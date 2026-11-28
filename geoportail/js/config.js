@@ -43,7 +43,7 @@ const STYLES = {
 };
 
 const BASEMAPS = {
-  "Clair (Carto)": ["https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png", "© OpenStreetMap, © CARTO"],
+  "Clair (Carto)": ["https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=cb1_4mjz_1_361c8fc7f3ba9a7a99fb2c93", "© OpenStreetMap, © CARTO"],
   "OpenStreetMap": ["https://tile.openstreetmap.org/{z}/{x}/{y}.png", "© OpenStreetMap"],
   "Satellite (Esri)": ["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", "© Esri"]
 };
