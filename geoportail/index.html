@@ -60,6 +60,38 @@
     <div id="pickerList"></div>
   </dialog>
 
+
+  <dialog id="exporter" aria-labelledby="expTitle">
+    <div class="phead">
+      <h2 id="expTitle">Télécharger la couche</h2>
+      <button type="button" id="expClose" class="x" aria-label="Fermer">✕</button>
+    </div>
+    <p class="note" id="expLayer"></p>
+    <div class="field">
+      <label class="opt"><input type="radio" name="expfmt" value="png" checked>
+        <span><b>PNG</b> : image colorisée telle qu'affichée</span></label>
+      <label class="opt"><input type="radio" name="expfmt" value="tif">
+        <span><b>GeoTIFF</b> : fichier original géoréférencé</span></label>
+    </div>
+    <div class="field">
+      <label for="expExtent">Emprise</label>
+      <select id="expExtent">
+        <option value="view">Vue actuelle de la carte</option>
+        <option value="maroc">Maroc entier</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="expSize">Taille (plus grand côté)</label>
+      <select id="expSize">
+        <option value="1024">1024 px</option>
+        <option value="2048" selected>2048 px</option>
+        <option value="4096">4096 px</option>
+      </select>
+    </div>
+    <button type="button" id="expGo" class="primary">Télécharger</button>
+    <p class="status" id="expStatus" role="status"></p>
+  </dialog>
+
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/georaster@1.6.0/dist/georaster.browser.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/georaster-layer-for-leaflet@4.1.2/dist/v3/webpack/bundle/georaster-layer-for-leaflet.min.js"></script>
