@@ -384,7 +384,7 @@ function renderPicker(){
       const n = active.filter(u => state[u].tid === t.id).length;
       const partial = !t.isPremium && ((t.premiumYears||[]).length || (t.methods||[]).some(m => m.premium)) ? '<span class="ptag">certaines options Premium</span>' : "";
       const meta = t.type === "methods" ? t.methods.map(m => m.label).join(" · ") : t.type === "years" ? `${t.years[0]}–${t.years[t.years.length-1]}` : t.times ? t.times.map(v=>v.slice(0,4)).join(" · ") : "";
-      if(t.locked) return `<a class="pitem locked" href="upgrade.php"><span>${esc(t.label)} <span class="badge">Premium</span></span><small>🔒 Réservé aux comptes Premium</small></a>`;
+      if(t.locked) return `<div class="pitem locked" aria-disabled="true"><span>${esc(t.label)} <span class="badge">Indisponible</span></span><small>Cette couche n’est pas accessible dans la version statique.</small></div>`;
       return `<button type="button" class="pitem" data-id="${t.id}">
         <span>${esc(t.label)}${t.isPremium?' <span class="badge">Premium</span>':""} ${partial}</span>
         <small>${n ? `✓ affichée ${n}× · ajouter une autre année` : esc(meta)}</small></button>`;
